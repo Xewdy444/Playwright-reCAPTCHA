@@ -18,7 +18,7 @@ setup(
     install_requires=[
         "playwright>=1.33.0,!=1.50.0",
         "pydub==0.25.1",
-        "SpeechRecognition==3.17.0",
+        "SpeechRecognition==3.18.0",
         "tenacity==9.2.1",
     ],
     classifiers=[
